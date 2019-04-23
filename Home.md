@@ -3,7 +3,7 @@
 The module can be used to distribute low jitter clock signal among 3U boards
 
 ## Board drawing
-![](https://github.com/m-labs/sinara/blob/master/Drawings/CLK_DIST.PNG)
+![Clocker v1.0](Clocker_v1.0_top_small.jpg)
 
 ## Specification
 - 2 inputs
