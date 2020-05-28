@@ -2,7 +2,6 @@
 # Low noise clock distribution module
 The module can be used to distribute low jitter clock signal among 3U boards
 
-## Board drawing
 ![Clocker v1.0](Clocker_v1.0_top_small.jpg)
 
 ## Specification
