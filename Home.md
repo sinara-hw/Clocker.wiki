@@ -1,8 +1,8 @@
+# Clocker
 
-# Low noise clock distribution module
-The module can be used to distribute low jitter clock signal among EEMs.
+Low noise clock distribution module.  The module can be used to distribute low jitter clock signal among EEMs.
 
-![Clocker v1.0](Clocker_v1.0_top_small.jpg)
+Design files (schematics, PCB layouts, BOMs) can be found at [Clocker/releases](https://github.com/sinara-hw/Clocker/releases).
 
 ## Specification
 - 2 inputs
@@ -11,6 +11,8 @@ The module can be used to distribute low jitter clock signal among EEMs.
 - low jitter <100fs RMS
 - 3U EEM format
 - 12V supply from EEM connector or front panel DC jack
+
+![Clocker v1.0](Clocker_v1.0_top_small.jpg)
 
 ## Grounding
 
