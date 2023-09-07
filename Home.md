@@ -5,7 +5,7 @@ Low noise clock distribution module.  The module can be used to distribute low j
 Design files (schematics, PCB layouts, BOMs) can be found at [Clocker/releases](https://github.com/sinara-hw/Clocker/releases).
 
 ## Specification
-- 2 inputs
+- 2 inputs (12 dBm < P < 15 dBm, [#12](https://github.com/sinara-hw/Clocker/issues/12) )
 - 10 outputs including 4 SMAs
 - frequency up to 1GHz
 - low jitter <100fs RMS
